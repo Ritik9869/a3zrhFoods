@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 60 755 370" role="img" aria-label="A3ZRH foods and institution">
+  <g transform="translate(20, 10)">
+    <path fill="#FFFFFF" d="M 235 68 C 110 80 80 190 120 280 C 150 340 235 375 290 395 C 230 365 160 315 140 260 C 110 180 150 100 235 68 Z" />
+    <path fill="#ED7D26" d="M 275 92 C 180 105 140 170 145 250 C 150 310 220 375 290 410 C 315 390 355 350 380 310 C 350 345 315 375 290 388 C 235 360 175 305 170 245 C 165 180 200 120 275 92 Z" />
+    <path fill="#ED7D26" d="M 240 270 Q 290 265 330 295 Q 280 330 240 270 Z" />
+    <path stroke="#FFFFFF" stroke-width="2" fill="none" opacity="0.85" d="M 245 273 Q 285 285 320 293" />
+    <path fill="#FFFFFF" d="M 270 365 C 330 330 380 260 415 175 L 380 195 L 430 115 L 440 205 L 405 185 C 370 265 320 335 270 365 Z" />
+    <g transform="translate(355, 60)">
+      <circle cx="45" cy="45" r="40" stroke="#FFFFFF" stroke-width="4.5" fill="none" />
+      <ellipse cx="45" cy="45" rx="20" ry="40" stroke="#FFFFFF" stroke-width="3.5" fill="none" />
+      <line x1="5" y1="45" x2="85" y2="45" stroke="#FFFFFF" stroke-width="3.5" />
+      <line x1="12" y1="23" x2="78" y2="23" stroke="#FFFFFF" stroke-width="3" />
+      <line x1="12" y1="67" x2="78" y2="67" stroke="#FFFFFF" stroke-width="3" />
+      <path fill="#ED7D26" d="M 55 35 L 70 52 L 105 15 L 115 25 L 70 70 L 45 45 Z" />
+    </g>
+    <text x="210" y="195" fill="#FFFFFF" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="78">A3</text>
+    <text x="225" y="260" fill="#FFFFFF" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="52" letter-spacing="3">ZRH</text>
+    <text x="475" y="245" fill="#FFFFFF" font-family="Times New Roman, Times, serif" font-weight="bold" font-size="72" letter-spacing="2">FOODS</text>
+    <line x1="475" y1="268" x2="800" y2="268" stroke="#ED7D26" stroke-width="4" />
+    <text x="475" y="305" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="bold" font-size="19" letter-spacing="1.5">AND INSTITUTION FOR EXPORTS</text>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <rect width="400" height="500" fill="#F7F8F6"/>
+  <rect x="40" y="60" width="320" height="320" rx="12" fill="#FFFFFF" stroke="#DCE2E8"/>
+  <rect x="80" y="100" width="240" height="180" rx="8" fill="#E8EEF2"/>
+  <text x="200" y="340" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#66737F">makhana</text>
+  <text x="200" y="365" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#66737F" opacity="0.7">TEMPORARY — REPLACE BEFORE PRODUCTION</text>
+</svg>

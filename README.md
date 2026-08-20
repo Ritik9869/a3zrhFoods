@@ -1,36 +1,72 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# A3ZRH Website
 
-## Getting Started
+Professional B2B export product catalogue for **A3ZRH foods and institution** — inspired by modern export catalogue UX, implemented as an original Next.js application.
 
-First, run the development server:
+## Quick start
 
 ```bash
+cd /Users/ritikagarwal/Downloads/a3zh-website
+cp .env.example .env.local
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open **http://localhost:3000** (redirects to `/en`).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Next.js 14 (App Router)
+- TypeScript
+- Tailwind CSS
+- next-intl (en, fr, de, hi)
 
-## Learn More
+## Project structure
 
-To learn more about Next.js, take a look at the following resources:
+```
+a3zh-website/
+├── data/                 # Editable catalogue & company data
+│   ├── products.ts
+│   ├── categories.ts
+│   ├── company.ts
+│   └── testimonials.ts
+├── locales/              # UI translations
+├── public/
+│   ├── branding/
+│   │   └── a3zrh-logo.png   # Official logo
+│   └── images/
+├── src/
+│   ├── app/[locale]/     # Pages
+│   ├── components/
+│   └── lib/
+└── docs/
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Customization
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| What | Where |
+|------|--------|
+| Logo | `/public/branding/a3zrh-logo.png` |
+| Company info | `data/company.ts` |
+| Products | `data/products.ts` |
+| Categories | `data/categories.ts` |
+| UI text | `locales/*.json` |
+| WhatsApp | `.env.local` → `NEXT_PUBLIC_WHATSAPP_NUMBER` |
+| Product images | `/public/images/products/` |
 
-## Deploy on Vercel
+## Documentation
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- [Reference analysis](docs/reference-analysis.md)
+- [Site map](docs/site-map.md)
+- [Interaction map](docs/interaction-map.md)
+- [Data model](docs/data-model.md)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Build
+
+```bash
+npm run build
+npm start
+```
+
+## Licence
+
+Proprietary — A3ZRH.
